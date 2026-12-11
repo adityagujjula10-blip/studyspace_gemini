@@ -1,0 +1,7 @@
+{
+  "name": "studyspace-gemini",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local StudySpace website with a private Gemini API backend",
+  "scripts": { "start": "node server.js" }
+}
